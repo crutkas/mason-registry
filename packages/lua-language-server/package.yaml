@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:github/LuaLS/lua-language-server@3.19.0
+  id: pkg:github/crutkas/lua-language-server@arm64-e2e-20260812-luals
   asset:
     - target: darwin_arm64
       file: lua-language-server-{{version}}-darwin-arm64.tar.gz:libexec/
@@ -29,6 +29,9 @@ source:
       bin: exec:libexec/bin/lua-language-server
     - target: win_x64
       file: lua-language-server-{{version}}-win32-x64.zip
+      bin: bin/lua-language-server.exe
+    - target: win_arm64
+      file: lua-language-server-3.19.0-win32-arm64.zip
       bin: bin/lua-language-server.exe
 
   version_overrides:

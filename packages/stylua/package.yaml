@@ -12,7 +12,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:github/johnnymorganz/stylua@v2.5.2
+  id: pkg:github/crutkas/StyLua@arm64-e2e-20260812-stylua
   asset:
     - target: darwin_arm64
       file: stylua-macos-aarch64.zip
@@ -31,6 +31,9 @@ source:
       bin: stylua
     - target: win_x64
       file: stylua-windows-x86_64.zip
+      bin: stylua.exe
+    - target: win_arm64
+      file: stylua-windows-aarch64.zip
       bin: stylua.exe
 
   version_overrides:
