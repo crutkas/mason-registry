@@ -13,7 +13,7 @@ categories:
   - Formatter
 
 source:
-  id: pkg:github/mvdan/sh@v3.13.1
+  id: pkg:github/crutkas/sh@arm64-e2e-20260812-shfmt
   asset:
     - target: darwin_arm64
       file: shfmt_{{version}}_darwin_arm64
@@ -27,6 +27,8 @@ source:
       file: shfmt_{{version}}_windows_386.exe
     - target: win_x64
       file: shfmt_{{version}}_windows_amd64.exe
+    - target: win_arm64
+      file: shfmt_v3.13.1_windows_arm64.exe
 
 bin:
   shfmt: "{{source.asset.file}}"
